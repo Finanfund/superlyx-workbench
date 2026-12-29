@@ -1,0 +1,8 @@
+/build/
+/install/
+/node_modules/
+/workbench/node_modules/
+/.local/
+*.user
+*.pdb
+*.log

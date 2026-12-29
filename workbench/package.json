@@ -1,0 +1,22 @@
+{
+  "name": "latex-multimode-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node scripts/check-syntax.mjs",
+    "start": "node src/main.mjs",
+    "stop": "node scripts/stop-dashboard.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "diff": "^8.0.4",
+    "playwright-core": "1.62.1",
+    "yauzl": "^3.2.0",
+    "zod": "^3.25.76"
+  }
+}

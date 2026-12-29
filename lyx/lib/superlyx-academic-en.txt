@@ -1,0 +1,13 @@
+# Common academic terms; extend in your own user dictionary.
+adiabaticity
+barycentric
+birefringence
+covariance
+eigenfrequency
+eigenmode
+geodesic
+invariantly
+nonlinearity
+wavenumber
+
+# Modified for the SuperLyX derivative; public-source edition dated 2026-12-29.

@@ -1,0 +1,14 @@
+#% Do not delete the line below; configure depends on this
+#  \DeclareLaTeXClass[docbook]{DocBook Article (XML)}
+#  \DeclareCategory{Articles}
+# DocBook textclass definition file.
+# Author : Jose' Matos <jamatos@lyx.org>
+
+Format 111
+Input db_stdclass.inc
+
+# Exclude higher, or equal, sections:
+NoStyle Part
+NoCounter part
+NoStyle Chapter
+NoCounter chapter

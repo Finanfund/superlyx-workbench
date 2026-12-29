@@ -1,0 +1,8 @@
+Killing Qt4
+===========
+
+Things left to do before release, obtained using:
+  git grep -il 'qt *4'
+
+* macOS (Stephan):
+  - update INSTALL.MacOSX

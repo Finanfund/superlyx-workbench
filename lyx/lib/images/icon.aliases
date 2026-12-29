@@ -1,0 +1,14 @@
+# Aliases for icon names. This allows to avoid duplication of icons
+# Each line is of the form
+#   <original substring> <replacement substring>
+dialog-toggle dialog-show
+dialog-show_pdf-preview buffer-view_pdf
+live-editing-review vc-compare
+live-editing-highlight changes-track
+layout_ layout-toggle_
+tabular-feature_set tabular-feature_toggle
+# use same icon for outline-in/out regardless of "local" argument
+outline-in_local outline-in
+outline-out_local outline-out
+
+# Modified for the SuperLyX derivative; public-source edition dated 2026-12-29.

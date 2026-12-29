@@ -1,0 +1,7 @@
+lyx
+liblyxcore.a
+liblyxgraphics.a
+liblyxinsets.a
+liblyxmathed.a
+moc_*.cpp
+lyx_commit_hash.h
