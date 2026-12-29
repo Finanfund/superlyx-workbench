@@ -6,11 +6,11 @@
 
 - [工作台实录：读源文件、看图、切换副本并比较三份手稿](docs/media/workbench-tour.webm) · [工作台截图](docs/media/workbench.png) · [共同基线截图](docs/media/review.png)
 
-<!-- inline-demo-0 -->
+https://github.com/user-attachments/assets/aa7633bf-c243-4789-a78f-a15129e4c550
 
 - [原生 PDF 阅读器实录：适宽、翻页、双色曲线在深色纸面上的表现和并排阅读](docs/media/native-reader-tour.webm) · [双页视图](docs/media/native-reader.png)
 
-<!-- inline-demo-1 -->
+https://github.com/user-attachments/assets/7a0de1ef-e114-410d-9b02-35f61bd2ea8f
 
 - [演示说明与离线观看页](docs/tour.html) · [构建步骤](docs/BUILD.md) · [许可证与上游归属](docs/THIRD_PARTY.md)
 
